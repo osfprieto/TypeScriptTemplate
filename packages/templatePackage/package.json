@@ -24,7 +24,7 @@
         "@types/jest": "^30.0.0",
         "@types/node": "^22.0.0",
         "jest": "^30.5.2",
-        "just-scripts": "^2.6.2",
+        "just-scripts": "^3.0.0",
         "ts-jest": "^29.4.15",
         "typescript": "~6.0.3"
     }
