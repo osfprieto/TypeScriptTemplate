@@ -2295,10 +2295,10 @@ kleur@^3.0.3:
   resolved "https://registry.npmjs.org/kleur/-/kleur-3.0.3.tgz"
   integrity sha512-eTIzlVOSUR+JxdDFepEYcBMtZ9Qqdef+rnzWdRZuMbOywu5tO2w2N7rqjoANZ5k9vywhL6Br1VRjUIgTQx4E8w==
 
-lage@^2.17.1:
-  version "2.17.1"
-  resolved "https://registry.yarnpkg.com/lage/-/lage-2.17.1.tgz#b53c28a0df64066878a4d61b4eeb5371eeabdfae"
-  integrity sha512-yQp+iMIPidHAIRuMgW4YAqU6sCKUTOlEzQFICARObdySLR9XsqQgPIf1s0XPiE9F7PbtqC6olyrEMjovg/c1wg==
+lage@^2.17.2:
+  version "2.17.2"
+  resolved "https://registry.yarnpkg.com/lage/-/lage-2.17.2.tgz#da3b27d5856eace929ecd00487524bf7a0a8ea5b"
+  integrity sha512-CxjgUba1jyfw5kkAiWKSbbiWDG8oOCvsj68TUk5DXoHsDd74ldyxB+Gp9AiBtzkJsMsdB5lwUZO2saTYkSE8IA==
   dependencies:
     glob-hasher "^1.4.2"
   optionalDependencies:
